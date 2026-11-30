@@ -10,5 +10,4 @@ Narzędzie CLI w C++20 do analizy i modyfikacji plików wykonywalnych PE (Portab
 - [x] Analiza struktury PE32 / PE32+
 - [x] Konfiguracja środowiska (VS 2022, CMake, NASM, PE-bear, x64dbg, VM Win10)
 - [x] Prototyp parsera nagłówków i sekcji (`src/main.cpp`)
-- [x] Ręczny PoC wstrzyknięcia sekcji `.inject` ze skokiem `JMP rel32` (zgodny z ASLR)
 - [ ] Implementacja modułu buildera sekcji i patchera payloadu
