@@ -1,0 +1,21 @@
+; Szkic stubu x64 - zapis i odtworzenie podstawowych rejestrow przed powrotem do OEP
+BITS 64
+
+start:
+    push rax
+    push rcx
+    push rdx
+    push r8
+    push r9
+
+    ; Miejsce na docelowy payload (shellcode)
+    nop
+
+    pop r9
+    pop r8
+    pop rdx
+    pop rcx
+    pop rax
+
+    ; Docelowo patchowane przez narzedzie na: jmp rel32 (0xE9 + offset do oryginalnego EP)
+    db 0xE9, 0x00, 0x00, 0x00, 0x00
