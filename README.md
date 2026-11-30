@@ -3,8 +3,8 @@
 Narzędzie CLI w C++20 do analizy i modyfikacji plików wykonywalnych PE (Portable Executable) bez ciężkich zależności zewnętrznych (oparte na `<winnt.h>` i STL).
 
 ## Autorzy
-- Jakub Rozwadowski (parser, walidacja, CLI)
-- Wiktor Mróz (dodawanie sekcji, stuby x86/x64, testy)
+- Jakub Rozwadowski
+- Wiktor Mróz 
 
 ## Aktualny status
 - [x] Analiza struktury PE32 / PE32+
